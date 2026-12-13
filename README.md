@@ -25,6 +25,6 @@ Two simulated phishing investigations conducted during cybersecurity training in
 
 ## Scope and confidentiality
 
-These are anonymised summaries of simulated training investigations, not production incidents or employment experience. Case 01 is a preliminary summary based on indexed extracts of the original report; its full document and screenshots could not be reopened. Case 02 is derived from the final written report. Raw telemetry has not been independently revalidated. Original assessment files, screenshots, names, email addresses, host identifiers, network addresses, malicious domains and command strings are excluded. Recommended response actions are not claims of completed containment.
+These are anonymised summaries of simulated training investigations, not production incidents or employment experience. Both uploaded source PDFs and their embedded screenshots were reviewed. Raw telemetry has not been independently revalidated. Original assessment files, unredacted screenshots, names, email addresses, host identifiers, network addresses, malicious domains and raw command strings are excluded. Selected anonymised screenshot excerpts are catalogued in the [evidence index](evidence/README.md). Recommended response actions are not claims of completed containment.
 
-Keep this repository private until the remaining source review and applicable publication permission are complete.
+Keep this repository private until the selected evidence is uploaded, verified and applicable publication permission is confirmed.
