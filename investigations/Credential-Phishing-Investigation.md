@@ -2,7 +2,7 @@
 
 **Training exercise:** July 2026 | **Reported verdict:** True Positive | **Reported severity:** High
 
-**Review status:** Preliminary portfolio summary based on indexed report extracts.
+**Review status:** Full source PDF reviewed (30 July 2026 portfolio edition).
 
 ## Executive summary
 
@@ -12,7 +12,7 @@ An email impersonating Microsoft directed a recipient to a lookalike sign-in sit
 
 - Reviewed the suspicious domain and located the related email.
 - Examined the embedded URL and correlated it with network events from the recipient's endpoint.
-- Checked the firewall disposition and identified an allowed HTTPS connection to the same URL approximately one minute after the recorded email receipt.
+- Checked the firewall disposition and identified an allowed HTTPS connection to the same URL 69 seconds after the recorded email event, using the report's displayed Kibana timestamps.
 - Used the matching URL and timing to support the phishing classification.
 
 ## Evidence and assessment
@@ -31,4 +31,4 @@ Preserve email, browser, firewall and endpoint evidence; isolate the affected en
 
 ## Lessons and limitations
 
-An email alert alone does not establish compromise. Correlating the email and firewall events supports a more defensible severity assessment. This summary is based on indexed extracts of the August 2026 portfolio edition; the full report and original screenshots remain pending review. Exact identifiers and timestamps are omitted. Recommended actions are not represented as completed.
+An email alert alone does not establish compromise. Correlating the email and firewall events supports a more defensible severity assessment. This summary is based on the full 30 July 2026 portfolio edition (pp. 2–9), including its screenshots. The report's alert timestamp precedes the recorded email event; this discrepancy has not been independently resolved. Source identifiers are omitted. The selected evidence is catalogued in the [evidence index](../evidence/README.md). Recommended actions are not represented as completed.
