@@ -1,6 +1,6 @@
 # Evidence correlation and response matrix
 
-Analytical comparison of two simulated phishing investigations, derived from the original written reports and available indexed extracts. This is not raw telemetry.
+Analytical comparison of two simulated phishing investigations, derived from the two full uploaded portfolio PDFs. This is not raw telemetry.
 
 | Dimension | Case 01: Credential phishing | Case 02: Phishing: Unfolding |
 | --- | --- | --- |
@@ -22,4 +22,4 @@ Analytical comparison of two simulated phishing investigations, derived from the
 | Recovery | Validate affected systems and accounts before restoring access |
 | Prevention | Strengthen email filtering, MFA, endpoint monitoring, DNS anomaly detection and access controls |
 
-The matrix consolidates the reports' recommendations and generalises their recovery implications. It does not claim that response actions were carried out. The incidents are separate scenarios, not a single correlated attack. Case 01 remains preliminary pending full-source review. Original screenshots are not included.
+The matrix consolidates the reports' recommendations and generalises their recovery implications. It does not claim that response actions were carried out. The incidents are separate scenarios, not a single correlated attack. Both uploaded source reports have been reviewed. Selected, anonymised screenshot excerpts are catalogued in the [evidence index](../evidence/README.md); original documents and unredacted screenshots are excluded.
