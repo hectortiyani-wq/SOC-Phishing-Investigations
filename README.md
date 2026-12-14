@@ -27,4 +27,4 @@ Two simulated phishing investigations conducted during cybersecurity training in
 
 These are anonymised summaries of simulated training investigations, not production incidents or employment experience. Both uploaded source PDFs and their embedded screenshots were reviewed. Raw telemetry has not been independently revalidated. Original assessment files, unredacted screenshots, names, email addresses, host identifiers, network addresses, malicious domains and raw command strings are excluded. Selected anonymised screenshot excerpts are catalogued in the [evidence index](evidence/README.md). Recommended response actions are not claims of completed containment.
 
-Keep this repository private until the selected evidence is uploaded, verified and applicable publication permission is confirmed.
+The selected redacted evidence has been uploaded and visually reviewed. Keep this repository private until applicable publication permission is confirmed.
