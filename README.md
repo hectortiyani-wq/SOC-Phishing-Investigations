@@ -2,7 +2,7 @@
 
 **Defensive security | Email threat analysis | SIEM-based event correlation**
 
-Two simulated phishing investigations conducted during cybersecurity training in July 2026 using Elastic Stack (ELK) and Kibana in the TryHackMe SOC Simulator. The cases demonstrate how email, network and endpoint evidence supports incident classification, severity assessment and response planning.
+This portfolio contains two simulated phishing investigations that were conducted during a cybersecurity training in July 2026 using Elastic Stack (ELK) and Kibana in the TryHackMe SOC Simulator. The cases demonstrate how email, network and endpoint evidence supports incident classification, severity assessment and response planning.
 
 ## Investigations
 
